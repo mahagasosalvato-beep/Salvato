@@ -1,0 +1,186 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:black;
+color:white;
+}
+
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+background:#111;
+}
+
+.logo{
+color:red;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav a:hover{
+color:red;
+}
+
+
+.home{
+display:flex;
+justify-content:space-around;
+align-items:center;
+height:90vh;
+}
+
+.home-text h1{
+font-size:50px;
+color:red;
+}
+
+
+.floating{
+animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0px);}
+50%{transform:translateY(-10px);}
+100%{transform:translateY(0px);}
+}
+
+
+.shadow{
+text-shadow:0 0 10px rgb(56, 1, 253),0 0 20px red;
+
+}
+
+
+.home-img img{
+width:250px;
+border-radius:65%;
+box-shadow: 0 0 10px rgb(253, 1, 1), 0 0 20px rgb(223, 247, 9);
+
+animation:photoMove 4s infinite ease-in-out;
+}
+
+@keyframes photoMove{
+0%{transform:translateY(0);}
+50%{transform:translateY(-20px);}
+100%{transform:translateY(0);}
+}
+
+
+table{
+    width: 60%;
+    border-collapse: collapse;
+    margin: 20px auto;
+    background: rgb(3, 27, 241);
+}
+
+th, td{
+    border: 1px solid #3b06fd;
+    padding: 10px;
+    text-align: center;
+}
+
+th{
+    background-color: #2802fa;
+    color: white;
+}
+
+tr:nth-child(even){
+    background-color: #2a05fd;
+}
+
+tr:hover{
+    background-color: #ffb004;
+}
+
+
+button{
+padding:10px 20px;
+border:none;
+background:red;
+color:white;
+cursor:pointer;
+margin-top:20px;
+transition:0.3s;
+}
+
+button:hover{
+background:white;
+color:red;
+}
+
+
+.projects{
+display:flex;
+gap:20px;
+padding:40px;
+}
+
+.card{
+background:#111;
+padding:20px;
+border-radius:10px;
+transition:0.4s;
+}
+
+.card:hover{
+transform:scale(1.1);
+box-shadow:0 0 20px red;
+}
+
+
+section{
+padding:60px;
+text-align:center;
+}
+
+#naval{
+    text-decoration: none;
+}
+.section{
+    background-color: #4b0ff1;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+}
+
+.section-title{
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #808386;
+    border-bottom: 2px solid #3498db;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.section p{
+    font-size: 16px;
+    margin: 8px 0;
+    color: #333;
+}
+
+.section a{
+    color: #3498db;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.section a:hover{
+    text-decoration: underline;
+    color: #2980b9;
+}
